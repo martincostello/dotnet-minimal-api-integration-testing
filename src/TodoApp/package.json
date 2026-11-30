@@ -27,7 +27,7 @@
     "@typescript-eslint/parser": "8.74.0",
     "@vitest/eslint-plugin": "1.6.28",
     "eslint": "10.15.0",
-    "eslint-config-prettier": "10.1.8",
+    "eslint-config-prettier": "10.1.9",
     "globals": "17.14.0",
     "moment": "2.31.0",
     "prettier": "3.10.1",
