@@ -28,7 +28,7 @@
     "@vitest/eslint-plugin": "1.6.28",
     "eslint": "10.16.0",
     "eslint-config-prettier": "10.1.9",
-    "globals": "17.14.0",
+    "globals": "17.15.0",
     "moment": "2.31.0",
     "prettier": "3.10.1",
     "ts-loader": "9.6.2",
