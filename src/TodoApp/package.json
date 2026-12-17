@@ -30,7 +30,7 @@
     "eslint-config-prettier": "10.2.0",
     "globals": "17.15.0",
     "moment": "2.31.0",
-    "prettier": "3.10.2",
+    "prettier": "3.10.3",
     "ts-loader": "9.6.2",
     "typescript": "6.0.3",
     "vitest": "5.1.2",
