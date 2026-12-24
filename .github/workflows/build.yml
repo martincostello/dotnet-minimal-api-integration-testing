@@ -70,13 +70,13 @@ jobs:
         NUGET_XMLDOC_MODE: skip
 
     - name: Upload coverage to Codecov
-      uses: codecov/codecov-action@v7.1.1
+      uses: codecov/codecov-action@v7.2.0
       with:
         flags: ${{ matrix.os-name }}
         token: ${{ secrets.CODECOV_TOKEN }}
 
     - name: Upload test results to Codecov
-      uses: codecov/codecov-action@v7.1.1
+      uses: codecov/codecov-action@v7.2.0
       if: ${{ !cancelled() }}
       with:
         flags: ${{ matrix.os-name }}
